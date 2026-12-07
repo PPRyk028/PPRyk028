@@ -3,10 +3,10 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/contribution-life-dark.svg">
+    srcset="https://raw.githubusercontent.com/PPRyk028/PPRyk028/output/contribution-life-dark.svg">
   <img
     alt="Conway's Game of Life"
-    src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/contribution-life.svg">
+    src="https://raw.githubusercontent.com/PPRyk028/PPRyk028/output/contribution-life.svg">
 </picture>
 
 <!--
