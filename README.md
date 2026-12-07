@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/contribution-life-dark.svg">
+  <img
+    alt="Conway's Game of Life"
+    src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/contribution-life.svg">
+</picture>
+
 <!--
 **PPRyk028/PPRyk028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
