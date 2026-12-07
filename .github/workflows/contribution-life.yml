@@ -1,0 +1,39 @@
+name: Contribution Life
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: satomasahiro2005/contribution-life@v1
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          layout: calendar
+          rule: B3/S23
+          edges: torus
+          frame_ms: 150
+
+      - name: Publish animation
+        run: |
+          set -e
+          tmp=$(mktemp -d)
+          cp dist/*.svg "$tmp/"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git switch --orphan output
+          cp "$tmp/"*.svg .
+          git add -- *.svg
+          git commit -m "Update contribution life"
+          git push --force origin HEAD:output
