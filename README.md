@@ -20,3 +20,6 @@
     alt="Conway's Game of Life"
     src="https://raw.githubusercontent.com/PPRyk028/PPRyk028/output/contribution-life.svg">
 </picture>
+<p align="center">
+  <sub> A little cellular automaton powered by commits (B3/S23) </sub>
+</p>
