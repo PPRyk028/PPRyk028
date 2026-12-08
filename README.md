@@ -8,7 +8,7 @@
 
 ### Tech Stack
 
-![Skills](https://skillicons.dev/icons?i=cpp,rust,py,ts,cmake,git,linux)
+![Skills](https://skillicons.dev/icons?i=cpp,rust,py,ts,js)
 
 
 
