@@ -1,4 +1,16 @@
-## Hi there 👋
+### Hi there! 👋 I'm Juro (a professional beginner) <3
+
+🧠 Currently preparing for ICPC and the Putnam
+
+🎮 Looking forward to getting back to my indie games & engines!
+
+---
+
+### Tech Stack
+
+![Skills](https://skillicons.dev/icons?i=cpp,rust,py,ts,cmake,git,linux)
+
+
 
 <picture>
   <source
@@ -8,18 +20,3 @@
     alt="Conway's Game of Life"
     src="https://raw.githubusercontent.com/PPRyk028/PPRyk028/output/contribution-life.svg">
 </picture>
-
-<!--
-**PPRyk028/PPRyk028** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
